@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ECA Frontend</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,59 +21,89 @@
 
 <div class="layout">
 
+    <!-- SIDEBAR -->
     <aside class="sidebar">
         <div class="brand">
             <div class="brand-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                    <line x1="12" y1="22" x2="12" y2="15.5"/>
+                    <polyline points="22 8.5 12 15.5 2 8.5"/>
+                </svg>
             </div>
-            <span class="brand-name">ECA</span>
+            <span class="brand-name">DASHBOARD</span>
         </div>
 
         <nav class="nav">
             <span class="nav-label">Modules</span>
+
             <a class="nav-item active" href="#users-section" onclick="setActive(this)">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
                 Users
             </a>
+
             <a class="nav-item" href="#notices-section" onclick="setActive(this)">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
                 Notices
             </a>
+
             <a class="nav-item" href="#files-section" onclick="setActive(this)">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                </svg>
                 Files
             </a>
         </nav>
 
         <div class="sidebar-footer">
             <div class="status-dot"></div>
-            <span>Microservice Online</span>
+            <span>Online</span>
         </div>
     </aside>
 
+    <!-- MAIN -->
     <main class="main">
 
         <header class="topbar">
             <div>
-                <h1 class="page-title">ECA Microservice</h1>
+                <h1 class="page-title">Campus Notice And File Sharing System</h1>
                 <p class="page-sub">Management Dashboard</p>
             </div>
             <div class="topbar-actions">
-                <div class="chip">v1.0.0</div>
+               <!-- <div class="chip">v1.0.0</div>-->
             </div>
         </header>
 
-        <!-- USERS -->
+        <!-- ══ USERS ══ -->
         <section class="card" id="users-section">
             <div class="card-header">
                 <div class="card-icon users-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
                 </div>
                 <div>
                     <h2 class="card-title">User Management</h2>
-                    <p class="card-desc">Add and view registered users</p>
+                   <!-- <p class="card-desc">Add, view, update and delete users</p>-->
                 </div>
             </div>
+
+            <!-- Edit banner -->
+            <div class="edit-banner" id="userEditBanner">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                Editing user: <strong id="editingUserName"></strong>
+            </div>
+
+            <input type="hidden" id="userId">
 
             <div class="form-grid">
                 <div class="field">
@@ -90,30 +121,60 @@
             </div>
 
             <div class="btn-row">
-                <button class="btn btn-primary" onclick="addUser()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-                    Save User
+                <button class="btn btn-primary" onclick="saveOrUpdateUser()">
+                    <span id="saveUserBtnText">Save User</span>
                 </button>
-                <button class="btn btn-ghost" onclick="loadUsers()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-                    Load Users
-                </button>
+                <button class="btn btn-ghost" onclick="loadUsers()">Load Users</button>
+                <button class="btn btn-ghost" id="cancelUserBtn" onclick="clearUserForm()" style="display:none">Cancel</button>
+                <button class="btn btn-ghost" onclick="clearUserForm()">Clear</button>
             </div>
 
-            <ul class="list" id="userList"></ul>
+            <!-- Table -->
+            <div class="table-wrap" id="userTableWrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="userTableBody"></tbody>
+                </table>
+            </div>
+            <div class="empty-state" id="userEmpty">
+                <div class="empty-state-icon">👤</div>
+                <p>No users found</p>
+                <span>Add a user above or load from server</span>
+            </div>
         </section>
 
-        <!-- NOTICES -->
+        <!-- ══ NOTICES ══ -->
         <section class="card" id="notices-section">
             <div class="card-header">
                 <div class="card-icon notices-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
                 </div>
                 <div>
-                    <h2 class="card-title">Notice Board</h2>
-                    <p class="card-desc">Publish and manage announcements</p>
+                    <h2 class="card-title">Notice Management</h2>
+                   <!-- <p class="card-desc">Add, view, update and delete notices</p>-->
                 </div>
             </div>
+
+            <!-- Edit banner -->
+            <div class="edit-banner" id="noticeEditBanner">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                Editing notice: <strong id="editingNoticeTitle"></strong>
+            </div>
+
+            <input type="hidden" id="noticeId">
 
             <div class="form-grid">
                 <div class="field">
@@ -127,36 +188,62 @@
             </div>
 
             <div class="btn-row">
-                <button class="btn btn-primary" onclick="addNotice()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-                    Save Notice
+                <button class="btn btn-primary" onclick="saveOrUpdateNotice()">
+                    <span id="saveNoticeBtnText">Save Notice</span>
                 </button>
-                <button class="btn btn-ghost" onclick="loadNotices()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-                    Load Notices
-                </button>
+                <button class="btn btn-ghost" onclick="loadNotices()">Load Notices</button>
+                <button class="btn btn-ghost" id="cancelNoticeBtn" onclick="clearNoticeForm()" style="display:none">Cancel</button>
+                <button class="btn btn-ghost" onclick="clearNoticeForm()">Clear</button>
             </div>
 
-            <ul class="list" id="noticeList"></ul>
+            <!-- Table -->
+            <div class="table-wrap" id="noticeTableWrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Content</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="noticeTableBody"></tbody>
+                </table>
+            </div>
+            <div class="empty-state" id="noticeEmpty">
+                <div class="empty-state-icon">📋</div>
+                <p>No notices found</p>
+                <span>Create a notice above or load from server</span>
+            </div>
         </section>
 
-        <!-- FILES -->
+        <!-- ══ FILES ══ -->
         <section class="card" id="files-section">
             <div class="card-header">
                 <div class="card-icon files-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                    </svg>
                 </div>
                 <div>
                     <h2 class="card-title">File Manager</h2>
-                    <p class="card-desc">Upload and browse stored files</p>
+                    <!--<p class="card-desc">Upload, view and delete files</p>-->
                 </div>
             </div>
 
-            <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()" ondragover="dragOver(event)" ondragleave="dragLeave(event)" ondrop="dropFile(event)">
+            <div class="upload-zone" id="uploadZone"
+                 onclick="document.getElementById('fileInput').click()"
+                 ondragover="dragOver(event)"
+                 ondragleave="dragLeave(event)"
+                 ondrop="dropFile(event)">
                 <div class="upload-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="16 16 12 12 8 16"/>
+                        <line x1="12" y1="12" x2="12" y2="21"/>
+                        <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/>
+                    </svg>
                 </div>
-                <p class="upload-text">Click or drag & drop to upload</p>
+                <p class="upload-text">Drop file here or click to browse</p>
                 <p class="upload-sub">Any file type supported</p>
                 <input type="file" id="fileInput" style="display:none" onchange="updateFileName(this)">
             </div>
@@ -165,17 +252,28 @@
             <p class="upload-message" id="uploadMessage"></p>
 
             <div class="btn-row">
-                <button class="btn btn-primary" onclick="uploadFile()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
-                    Upload File
-                </button>
-                <button class="btn btn-ghost" onclick="loadFiles()">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-                    Load Files
-                </button>
+                <button class="btn btn-primary" onclick="uploadFile()">Upload File</button>
+                <button class="btn btn-ghost" onclick="loadFiles()">Load Files</button>
+                <button class="btn btn-ghost" onclick="clearFileInput()">Clear</button>
             </div>
 
-            <ul class="list" id="fileList"></ul>
+            <!-- Table -->
+            <div class="table-wrap" id="fileTableWrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>File Name</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="fileTableBody"></tbody>
+                </table>
+            </div>
+            <div class="empty-state" id="fileEmpty">
+                <div class="empty-state-icon">📁</div>
+                <p>No files uploaded</p>
+                <span>Upload a file above or load from server</span>
+            </div>
         </section>
 
     </main>
@@ -184,104 +282,5 @@
 <div class="toast" id="toast"></div>
 
 <script src="script.js"></script>
-<script>
-    function setActive(el) {
-        document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
-        el.classList.add('active');
-    }
-
-    function showToast(msg, type) {
-        const t = document.getElementById('toast');
-        t.textContent = msg;
-        t.className = 'toast show ' + (type || '');
-        setTimeout(() => t.className = 'toast', 3000);
-    }
-
-    function updateFileName(input) {
-        const name = input.files[0]?.name;
-        document.getElementById('uploadName').textContent = name ? '📎 ' + name : '';
-    }
-
-    function dragOver(e) {
-        e.preventDefault();
-        document.getElementById('uploadZone').classList.add('drag-over');
-    }
-    function dragLeave(e) {
-        document.getElementById('uploadZone').classList.remove('drag-over');
-    }
-    function dropFile(e) {
-        e.preventDefault();
-        dragLeave(e);
-        const fi = document.getElementById('fileInput');
-        fi.files = e.dataTransfer.files;
-        updateFileName(fi);
-    }
-</script>
 </body>
 </html>
-
-
-
-
-
-
-
-<!--
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ECA Frontend</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<h1>ECA Microservice Frontend</h1>
-
-<section>
-    <h2>Add User</h2>
-    <input type="text" id="userName" placeholder="Enter user name">
-    <input type="text" id="userEmail" placeholder="Enter email">
-    <input type="text" id="userRole" placeholder="Enter role">
-    <button onclick="addUser()">Save User</button>
-</section>
-
-<section>
-    <h2>User List</h2>
-    <button onclick="loadUsers()">Load Users</button>
-    <ul id="userList"></ul>
-</section>
-
-
-<section>
-    <h2>Add Notice</h2>
-    <input type="text" id="noticeTitle" placeholder="Enter notice title">
-    <input type="text" id="noticeContent" placeholder="Enter notice content">
-    <button onclick="addNotice()">Save Notice</button>
-</section>
-
-<section>
-    <h2>Notice List</h2>
-    <button onclick="loadNotices()">Load Notices</button>
-    <ul id="noticeList"></ul>
-</section>
-
-
-<section>
-    <h2>Upload File</h2>
-    <input type="file" id="fileInput">
-    <button onclick="uploadFile()">Upload File</button>
-    <p id="uploadMessage"></p>
-</section>
-
-<section>
-    <h2>File List</h2>
-    <button onclick="loadFiles()">Load Files</button>
-    <ul id="fileList"></ul>
-</section>
-
-<script src="script.js"></script>
-
-</body>
-</html>-->
